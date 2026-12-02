@@ -232,7 +232,7 @@ z_1=W_1x+b_1
 은닉층에서 출력값이 나오기 전에 ReLU 함수를 거치면서 활성화합니다.
 
 ```math
-a_1=\operatorname{ReLU}(z_1)=\max(0,z_1)
+a_1=\mathrm{ReLU}(z_1)=\max(0,z_1)
 ```
 
 이 값을 받은 출력층에서는 항등함수를 사용하기 때문에 최종적으로 출력하는 예측값은 다음과 같습니다.
@@ -286,13 +286,13 @@ x
 \equiv
 \frac{\partial L}{\partial z_1}
 =
-(w_2\delta_2)\odot\operatorname{ReLU}'(z_1)
+(w_2\delta_2)\odot\mathrm{ReLU}'(z_1)
 ```
 
-(여기서 $\odot$는 원소별 곱을 의미하는 기호이고, $\operatorname{ReLU}'(z_1)$는 ReLU 함수의 도함수로,
+(여기서 $\odot$는 원소별 곱을 의미하는 기호이고, $\mathrm{ReLU}'(z_1)$는 ReLU 함수의 도함수로,
 
 ```math
-\operatorname{ReLU}'(z_{1j})=
+\mathrm{ReLU}'(z_{1j})=
 \begin{cases}
 1 & z_{1j}>0,\\
 0 & z_{1j}<0
